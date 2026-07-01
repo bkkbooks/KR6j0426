@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6j0426/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0426/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛手光明灌頂經最勝立印聖無動尊大威怒王念誦儀軌法品
+  identifiers:
+    krp: KR6j0426
+    cbeta: T21n1199
+    cbeta_old_id: T21n1199
+    authorityid: CA0001755
+    json_key: T1199
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1199.xml
+    old_id: T21n1199
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0426_000-T.yaml, hash: 'sha256:08ede8208fe4eb33011e41e1c8b7d7eecff115dc8970cbbef6f59380b7396a0e'}
+  - {seq: 1, filename: KR6j0426_001-T.yaml, hash: 'sha256:be6eb95635f90336b52d615025b971abb0cba300e78c9c16d8a5a436337fb432'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0426_000-T.markers.yaml, hash: 'sha256:8be29594c6765013716bbbbaa6ff1ffb0b31ec79b83f653a3e44aa688187304e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0426_001-T.markers.yaml, hash: 'sha256:34d9f2a8f02e9ab9ed333fc0dec693fb121ce5ae6a3cbe5894ed2f3f6f51c2e3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0426_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5332
+  label: '金剛手光明灌頂經最勝立印聖
+
+    無動尊大威怒王念誦儀軌法品
+
+    一卷'
+  type: juan
+  level: 1
+hash: sha256:22e828b8782bb5130d71173b343338480cb0eef4d2cb2c7afdfb3c41c1405e4a
