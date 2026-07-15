@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0426/v1
 canonical_location: https://kanripo.org/bkk/KR6j0426/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛手光明灌頂經最勝立印聖無動尊大威怒王念誦儀軌法品
   identifiers:
@@ -40,10 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0426_000.yaml, hash: 'sha256:08ede8208fe4eb33011e41e1c8b7d7eecff115dc8970cbbef6f59380b7396a0e'}
-  - {seq: 1, filename: KR6j0426_001.yaml, hash: 'sha256:be6eb95635f90336b52d615025b971abb0cba300e78c9c16d8a5a436337fb432'}
+  - {seq: 1, filename: KR6j0426_001.yaml, hash: 'sha256:1935e4aa8c5eaea7f91deca9f31352323e8f606f42a1d9f9d24862a2778dae21'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0426_000.markers.yaml, hash: 'sha256:fd795f61767594eb0f9af42f8c02cddc02da33f923f493ab1e81217caab59628'}
-  - {seq: 1, role: markers, filename: assets/KR6j0426_001.markers.yaml, hash: 'sha256:a2e2f1643857a6b7f4b990c3380b8e1377c714c58de248b7a91664b82748b01a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0426_001.markers.yaml, hash: 'sha256:6108e314c4997e16671c7fe78ffcafa27a47c97971eea7e257e2d5f6f5bde205'}
 table_of_contents:
 - ref:
     seq: 1
@@ -59,4 +59,7 @@ table_of_contents:
     一卷'
   type: juan
   level: 1
-hash: sha256:860138b257094393307ad1fd6e79c2842042972484ad6d03dbdd7704b3b2aa76
+hash: sha256:1d995d27d1ec68344bd2646b1d80ea8ee66117761332a6c84030cba7343abae4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
